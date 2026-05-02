@@ -1,0 +1,5 @@
+name: GeyserTextDisplayDistanceQuickFix
+version: '1.0'
+main: org.gbxd.geyserTextDisplayDistanceQuickFix.GeyserTextDisplayDistanceQuickFix
+api-version: '1.21'
+softdepend: [Geyser-Spigot, floodgate]

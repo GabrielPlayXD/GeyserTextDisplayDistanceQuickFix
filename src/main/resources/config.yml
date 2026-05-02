@@ -1,0 +1,3 @@
+# Intervalo em ticks que o plugin vai checar a distancia (20 ticks = 1 segundo)
+# Aumente se estiver causando lag no servidor
+check-interval: 20
